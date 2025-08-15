@@ -1,0 +1,95 @@
+:root {
+    --primary-color: #87CEEB;       /* Sky Blue */
+    --light-blue: #E1F5FE;          /* Lighter Sky Blue */
+    --dark-blue: #0288D1;           /* Darker accent */
+    --text-color: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Navigation */
+.bg-light-blue {
+    background-color: var(--light-blue);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    margin-bottom: 40px;
+}
+
+/* Cards */
+.border-light-blue {
+    border: 1px solid var(--primary-color);
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Tables */
+.table-light-blue {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+}
+
+.btn-outline-primary {
+    color: var(--dark-blue);
+    border-color: var(--dark-blue);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--dark-blue);
+    color: white;
+}
+
+/* Text Colors */
+.text-primary {
+    color: var(--dark-blue) !important;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-blue);
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 60px 0;
+    }
+    
+    .display-4 {
+        font-size: 2.5rem;
+    }
+}
